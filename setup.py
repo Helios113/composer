@@ -194,7 +194,7 @@ extra_deps['mlperf'] = [
 ]
 
 extra_deps['streaming'] = [
-    'mosaicml-streaming<1.0',
+    'mosaicml-streaming @ git+https://github.com/Helios113/streaming.git@local',
     'boto3>=1.21.45,<2',
     'paramiko>=3.4.0,<4',
 ]
